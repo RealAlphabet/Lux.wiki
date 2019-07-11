@@ -30,14 +30,18 @@
 For the regulars of [Laravel](https://github.com/laravel/laravel) don't worry. Lux router operate in the same way.  
 To start, open `app/routes.php` file.
 
-    Router::view('/', 'welcome');
+```PHP
+Router::view('/', 'welcome');
+```
 
 In this example, the base path of the website return the render of the welcome view.  
 This is a shortcut to.
 
-    Router::get('/', function() {
-        return View::render('welcome');
-    });
+```PHP
+Router::get('/', function() {
+    return View::render('welcome');
+});
+```
 
 As you can see, it's better to use `Router::view`.
 
@@ -46,10 +50,11 @@ As you can see, it's better to use `Router::view`.
 You probably want to use some arguments in your routes.
 I'll let you study this.
 
-    Router::get('/users/:id', function($id) {
-        return "User $id requested.";
-    });
-
+```PHP
+Router::get('/users/:id', function($id) {
+    return "User $id requested.";
+});
+```
 One more difference with [Laravel](https://github.com/laravel/laravel). Routes parameters are inspired by the NodeJS [Express](https://github.com/expressjs/express) framework.
 　
 
